@@ -22,7 +22,7 @@ class DecisionService extends ChangeNotifier {
   List<DecisionResult> get history => List.unmodifiable(_history);
 
   /// API Key for Google Generative AI (Gemini).
-  final String _apiKey = 'AIzaSyBjF1f5nw9_gdCicGi1t6G8aKqSnzaIRak';
+  final String _apiKey = '';
 
   /// Calls the Gemini AI to analyze a user's decision prompt.
   Future<void> analyzeDecision(String decisionPrompt) async {
